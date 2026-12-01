@@ -9,7 +9,7 @@
 
 ---
 
-### 🩺 About me
+### About me
 
 I work at the intersection of **health and technology**. My background is in **public health research**, and currently I am working in **AWS cloud infrastructure** as a developer.
 
