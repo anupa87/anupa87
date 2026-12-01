@@ -51,9 +51,7 @@ I'm interested in how well-built, secure cloud systems can turn health data into
 
 ### 🚧 Building in public
 
-My day-to-day work lives in private repositories, so this profile is where I build in the open. I'm revisiting my earlier projects, finishing them properly, and adding new ones focused on **health data** and **cloud-native apps**.
-
-Featured projects will appear here as each one is completed. ✨
+My day-to-day work lives in private repositories, so this profile is where I build in the open. 
 
 <!--
 Add a project when it's ready:
