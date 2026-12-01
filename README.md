@@ -1,46 +1,65 @@
-## Hello World 👋 
+<h1 align="center">Hi, I'm Anupa 👋</h1>
+<h3 align="center">Health Tech · Cloud Infrastructure · Software Development</h3>
 
-### I'm Anupa 🦋
-**Software Developer | Public Health Researcher | Health Tech Enthusiast** 
-
----
-
-### 🌱 About Me
-I'm a **software developer** with a background in **public health research**, passionate about merging **technology and wellbeing** to make a real-world impact.
-
----
-
-### 💻 Technical Skills
-
-- **Languages & Frameworks:**  
-  JavaScript (Node.js, React, Redux), Java (Spring Boot, Quarkus), SQL  
-
-- **Databases:**  
-  PostgreSQL, MySQL  
-
-- **Cloud & DevOps:**  
-  AWS (Certified Cloud Practitioner), Docker, GitHub, Linux  
-
-- **Tools & Design:**  
-  Figma, Adobe XD, Trello, Canva  
+<p align="center">
+  <a href="https://www.linkedin.com/in/anupathapa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:thapaanupa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.credly.com/badges/ef27a473-6577-44c2-ba7a-b550367a54b4/public_url"><img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"></a>
+</p>
 
 ---
 
-### 🏅 Certification  
-[![AWS Certified Cloud Practitioner](https://images.credly.com/size/340x340/images/746b88c0-370c-4205-8470-3a5b8dc9e7f3/image.png)](https://www.credly.com/badges/ef27a473-6577-44c2-ba7a-b550367a54b4/public_url)
+### 🩺 About me
+
+I work at the intersection of **health and technology**. My background is in **public health research**, and today I work in **AWS cloud infrastructure** as a developer.
+
+I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially around **sleep health** and **nutrition**.
+
+- ☁️ Working in **AWS infrastructure**, and always learning more of it
+- 🔬 Bringing a **public health research** mindset to data and software
+- 🤝 **Open to collaboration** on health data and health tech projects
+- 💬 Ask me about cloud, Java backends, or turning research questions into working tools
 
 ---
 
-### 🚀 Current Focus
+### 🛠️ Tech stack
 
-- Focusing on **Java backend development**, **API integration**, and **cloud-native applications**. 
-- Exploring **health data technologies** and **data visualization tools**, with a focus on **sleep health** and **nutrition**.
-  
-📌 Currently building hobby projects — stay tuned!
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,java,spring,js,nodejs,react,redux,postgres,mysql,docker,linux,git,figma" alt="Tech stack" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Cloud & DevOps** | AWS, Docker, Linux, Git |
+| **Backend** | Java (Spring Boot, Quarkus), Node.js, SQL |
+| **Frontend** | JavaScript, React, Redux |
+| **Data** | PostgreSQL, MySQL |
+| **Design** | Figma, Adobe XD |
 
 ---
 
-### 🌐 Connect with Me
+### 🚧 Building in public
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/anupathapa/)  
-- 📫 Email: thapaanupa@gmail.com  
+My day-to-day work lives in private repositories, so this profile is where I build in the open. I'm revisiting my earlier projects, finishing them properly, and adding new ones focused on **health data** and **cloud-native apps**.
+
+Featured projects will appear here as each one is completed. ✨
+
+<!--
+Add a project when it's ready:
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Project name](https://github.com/anupa87/REPO) | One line on the problem it solves | Java · AWS · PostgreSQL |
+-->
+
+---
+
+### 🎯 Current focus
+
+- Deepening my **AWS** skills, with infrastructure as code and serverless
+- **Java backend development** and API integration
+- Exploring **health data** and **data visualisation**
+
+---
+
+<p align="center"><i>Interested in health tech or health data? Let's connect.</i></p>
