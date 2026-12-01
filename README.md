@@ -5,6 +5,7 @@
   <a href="https://www.linkedin.com/in/anupathapa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:thapaanupa@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.credly.com/badges/ef27a473-6577-44c2-ba7a-b550367a54b4/public_url"><img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner"></a>
+  <a href="https://www.researchgate.net/profile/Anupa-Thapa"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
 </p>
 
 ---
@@ -17,7 +18,7 @@ Working on digitalisation in the health sector taught me that there's no one-siz
 
 - ☁️ Working in **AWS infrastructure**, and always learning more of it
 - 📊 Part-time **data analyst** managing **clinical trial data** with REDCap and Power Query
-- 🎓 **PhD researcher** in public health
+- 🎓 **PhD researcher** in public health ([ResearchGate](https://www.researchgate.net/profile/Anupa-Thapa))
 - 🔬 Bringing a **public health research** mindset to data and software
 - 🤝 **Open to collaboration** on health data and health tech projects
 - 💬 Ask me about cloud, Java backends, or turning research questions into working tools
