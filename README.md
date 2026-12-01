@@ -13,20 +13,29 @@
 
 I work at the intersection of **health and technology**. My background is in **public health research**, and currently I am working in **AWS cloud infrastructure** as a developer. Alongside that, I work part-time as a **data analyst** in **clinical trial data management**.
 
-I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially around **sleep health** and **nutrition**.
+I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially in **women's health**, **sleep health** and **nutrition**.
 
 - ☁️ Working in **AWS infrastructure**, and always learning more of it
 - 📊 Part-time **data analyst** managing **clinical trial data** with REDCap and Power Query
+- 🎓 **PhD researcher** in public health
 - 🔬 Bringing a **public health research** mindset to data and software
 - 🤝 **Open to collaboration** on health data and health tech projects
 - 💬 Ask me about cloud, Java backends, or turning research questions into working tools
 
 ---
 
+### 🔍 Interest areas
+
+| 👩 Women's health | 😴 Sleep health | 🥗 Nutrition | ☁️ Health data in the cloud |
+|:---:|:---:|:---:|:---:|
+| Health data that reflects women's needs | Turning sleep data into insight | Linking diet data to health outcomes | Secure, scalable platforms for health data |
+
+---
+
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,java,spring,js,nodejs,react,redux,postgres,mysql,docker,linux,git,figma" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=aws,java,spring,js,nodejs,react,redux,postgres,mysql,docker,linux,git" alt="Tech stack" />
 </p>
 
 | Area | Tools |
@@ -35,8 +44,8 @@ I'm interested in how well-built, secure cloud systems can turn health data into
 | **Backend** | Java (Spring Boot, Quarkus), Node.js, SQL |
 | **Frontend** | JavaScript, React, Redux |
 | **Data** | PostgreSQL, MySQL |
-| **Clinical data** | REDCap, Power Query |
-| **Design** | Figma, Adobe XD |
+| **Clinical & research data** | REDCap, Power Query, Excel / Microsoft 365 |
+| **AI** | LLMs, AI-assisted development |
 
 ---
 
