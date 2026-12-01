@@ -11,7 +11,7 @@
 
 ### About me
 
-I work at the intersection of **health and technology**. My background is in **public health research**, and currently I am working in **AWS cloud infrastructure** as a developer.
+I work at the intersection of **health and technology**. My background is in **public health research**, and currently I am working in **AWS cloud infrastructure** as a developer. Alongside that, I work part-time as a **data analyst** in **clinical trial data management**.
 
 I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially around **sleep health** and **nutrition**.
 
