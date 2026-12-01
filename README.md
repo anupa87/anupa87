@@ -13,7 +13,7 @@
 
 I work at the intersection of **health and technology**. My background is in **public health research**, and currently I am working in **AWS cloud infrastructure** as a developer. Alongside that, I work part-time as a **data analyst** in **clinical trial data management**.
 
-I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially in **women's health**, **sleep health** and **nutrition**.
+Working on digitalisation in the health sector taught me that there's no one-size-fits-all: good health tech is tailored to the people and workflows it serves, and builds only what's needed. I enjoy designing practical, secure solutions, in the cloud or not, that turn health data into something useful, especially in **women's health**, **sleep health** and **nutrition**.
 
 - ☁️ Working in **AWS infrastructure**, and always learning more of it
 - 📊 Part-time **data analyst** managing **clinical trial data** with REDCap and Power Query
@@ -26,26 +26,26 @@ I'm interested in how well-built, secure cloud systems can turn health data into
 
 ### 🔍 Interest areas
 
-| 👩 Women's health | 😴 Sleep health | 🥗 Nutrition | ☁️ Health data in the cloud |
+| 🔗 Health data integration | ☁️ Secure, right-sized cloud | 📱 Digital health tools | 🤖 AI for health data |
 |:---:|:---:|:---:|:---:|
-| Health data that reflects women's needs | Turning sleep data into insight | Linking diet data to health outcomes | Secure, scalable platforms for health data |
+| Connecting clinical, research and device data through APIs | Privacy-first infrastructure for sensitive data, without over-engineering | Tailored apps for women's health, sleep and nutrition | Practical, responsible use of LLMs on health data |
 
 ---
 
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,java,spring,js,nodejs,react,redux,postgres,mysql,docker,linux,git" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=aws,java,spring,ts,js,nodejs,react,redux,postgres,mysql,docker,linux,git,py" alt="Tech stack" />
 </p>
 
 | Area | Tools |
 |---|---|
 | **Cloud & DevOps** | AWS, Docker, Linux, Git |
 | **Backend** | Java (Spring Boot, Quarkus), Node.js, SQL |
-| **Frontend** | JavaScript, React, Redux |
+| **Frontend** | TypeScript, JavaScript, React, Redux |
 | **Data** | PostgreSQL, MySQL |
 | **Clinical & research data** | REDCap, Power Query, Excel / Microsoft 365 |
-| **AI** | LLMs, AI-assisted development |
+| **AI** | GitHub Copilot, LLMs, AI-assisted development |
 
 ---
 
@@ -67,7 +67,7 @@ Add a project when it's ready:
 
 - Deepening my **AWS** skills, with infrastructure as code and serverless
 - **Java backend development** and API integration
-- Exploring **health data** and **data visualisation**
+- 📚 Currently learning **Python** for **machine learning, data mining and information visualisation**
 
 ---
 
