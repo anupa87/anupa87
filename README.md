@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Anupa 👋</h1>
-<h3 align="center">Health Tech · Cloud Infrastructure · Software Development</h3>
+<h3 align="center">Health Tech · Cloud Infrastructure · Clinical Data · Software Development</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anupathapa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -16,6 +16,7 @@ I work at the intersection of **health and technology**. My background is in **p
 I'm interested in how well-built, secure cloud systems can turn health data into something useful for people, especially around **sleep health** and **nutrition**.
 
 - ☁️ Working in **AWS infrastructure**, and always learning more of it
+- 📊 Part-time **data analyst** managing **clinical trial data** with REDCap and Power Query
 - 🔬 Bringing a **public health research** mindset to data and software
 - 🤝 **Open to collaboration** on health data and health tech projects
 - 💬 Ask me about cloud, Java backends, or turning research questions into working tools
@@ -34,6 +35,7 @@ I'm interested in how well-built, secure cloud systems can turn health data into
 | **Backend** | Java (Spring Boot, Quarkus), Node.js, SQL |
 | **Frontend** | JavaScript, React, Redux |
 | **Data** | PostgreSQL, MySQL |
+| **Clinical data** | REDCap, Power Query |
 | **Design** | Figma, Adobe XD |
 
 ---
