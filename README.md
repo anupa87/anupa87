@@ -54,11 +54,12 @@ Working on digitalisation in the health sector taught me that there's no one-siz
 
 My day-to-day work lives in private repositories, so this profile is where I build in the open. 
 
-<!--
-Add a project when it's ready:
-
 | Project | What it does | Built with |
 |---|---|---|
+| **Library Management System**<br>[API](https://github.com/anupa87/Library-Management-System-Backend) · [Web app](https://github.com/anupa87/Library-Management-System-Frontend) | Full-stack app for borrowing and managing books, with role-based JWT auth, tested access rules and a one-command Docker setup | Java · Spring Boot · PostgreSQL · React · Docker · GitHub Actions |
+
+<!--
+Add a project when it's ready:
 | [Project name](https://github.com/anupa87/REPO) | One line on the problem it solves | Java · AWS · PostgreSQL |
 -->
 
