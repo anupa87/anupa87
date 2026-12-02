@@ -45,7 +45,7 @@ Working on digitalisation in the health sector taught me that there's no one-siz
 | **Backend** | Java (Spring Boot, Quarkus), Node.js, SQL |
 | **Frontend** | TypeScript, JavaScript, React, Redux |
 | **Data** | PostgreSQL, MySQL |
-| **Clinical & research data** | REDCap, Power Query, Excel / Microsoft 365 |
+| **Clinical & research data** | REDCap, SPSS, R, Power Query |
 | **AI** | GitHub Copilot, LLMs, AI-assisted development |
 
 ---
